@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WebRTC Meet</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <h2>Enter Room ID</h2>
+  <input type="text" id="roomInput" placeholder="Enter room ID" />
+  <button id="joinBtn">Join Room</button>
+
+  <div id="videos" style="display: none;">
+    <video id="localVideo" autoplay muted playsinline></video>
+    <video id="remoteVideo" autoplay playsinline></video>
+  </div>
+
+  <div id="controls" style="display: none;">
+    <button id="micBtn" title="Mute/Unmute"><i class="fa-solid fa-microphone"></i></button>
+    <button id="camBtn" title="Camera On/Off"><i class="fa-solid fa-video"></i></button>
+    <button id="endBtn" class="end" title="End Call"><i class="fa-solid fa-phone-slash"></i></button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

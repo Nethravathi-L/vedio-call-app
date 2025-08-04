@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  background-color: #1c1c1c;
+  color: white;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  font-size: 18px;
+}
+
+button#joinBtn {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #0b5ed7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#videos {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+video {
+  width: 45%;
+  max-width: 500px;
+  background: black;
+  border-radius: 10px;
+  border: 2px solid #333;
+}
+
+#controls {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  align-items: center;
+}
+
+#controls button {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  background-color: #444;
+  color: white;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.2s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+
+#controls button:hover {
+  background-color: #666;
+  transform: scale(1.1);
+}
+
+#controls button.end {
+  background-color: #d32f2f;
+}
+
+#controls button.end:hover {
+  background-color: #a32121;
+}
